@@ -81,19 +81,27 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       {
         name: "description",
         content:
-          "Desenvolvimento pessoal para homens e mulheres: entrevista individual, Jogo do Herói em grupo misto, plano coletivo e 30 dias de apoio de IA. Solicite uma entrevista.",
+          "Experiência de reconstrução para homens e mulheres: conversa individual, encontro guiado em grupo pequeno, plano de ação e 30 dias de apoio de IA. R$ 330 para membros fundadores. Inscrições até 04/12.",
       },
       { name: "author", content: "o.gentólogo" },
       { property: "og:title", content: "OS RESSURGENTES" },
       {
         property: "og:description",
-        content: "Descer ao fundo. Ressurgir transformado.",
+        content: "Uma nova fase começa em você. Membros fundadores: R$ 330. Encontro em 05/12.",
       },
       { property: "og:type", content: "website" },
       { property: "og:site_name", content: "OS RESSURGENTES" },
       { name: "twitter:card", content: "summary_large_image" },
+      {
+        property: "og:image",
+        content: "https://osressurgentes.com.br/media/os-ressurgentes-misto-poster.jpg",
+      },
+      {
+        name: "twitter:image",
+        content: "https://osressurgentes.com.br/media/os-ressurgentes-misto-poster.jpg",
+      },
       { name: "twitter:title", content: "OS RESSURGENTES" },
-      { name: "twitter:description", content: "Descer ao fundo. Ressurgir transformado." },
+      { name: "twitter:description", content: "Membros fundadores: R$ 330. Encontro em 05/12." },
       { name: "theme-color", content: "#0D0F0E" },
     ],
     links: [

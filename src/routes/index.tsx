@@ -233,7 +233,7 @@ function Nav() {
             className="ds-btn ds-btn-primary hidden md:inline-flex"
             style={{ padding: "0.65rem 1.15rem", fontSize: "0.7rem" }}
           >
-            Solicitar entrevista
+            Quero uma das 4 vagas
           </a>
           <button
             type="button"
@@ -294,7 +294,7 @@ function Nav() {
             onClick={() => setOpen(false)}
             className="ds-btn ds-btn-primary mt-6"
           >
-            Solicitar entrevista
+            Quero uma das 4 vagas
           </a>
         </nav>
       </div>
@@ -391,9 +391,9 @@ function Landing() {
                 className="mt-8 max-w-xl text-lg md:text-xl font-light leading-relaxed reveal"
                 style={{ color: "rgba(240,234,223,0.78)" }}
               >
-                Para homens e mulheres que estão adiando uma mudança importante. Uma entrevista só
-                sua, o Jogo do Herói online, com até quatro participantes, e um plano de ação para
-                começar a agir.
+                Para quem já sabe o que precisa mudar e ainda não deu o passo. Uma conversa só sua,
+                um encontro guiado com até quatro pessoas e um plano de ação escrito por você.
+                Membros fundadores: R$ 330.
               </p>
               <p className="serif mt-10 text-xl italic reveal" style={{ color: "var(--gold)" }}>
                 Descer ao fundo. Ressurgir transformado.
@@ -405,7 +405,7 @@ function Landing() {
                   rel="noopener noreferrer"
                   className="ds-btn ds-btn-primary"
                 >
-                  Solicitar entrevista
+                  Quero uma das 4 vagas
                 </a>
                 <a href="#video-travessia" className="ds-btn ds-btn-ghost">
                   Assistir à Travessia
@@ -415,7 +415,7 @@ function Landing() {
                 className="mt-6 text-xs uppercase tracking-[0.32em] reveal"
                 style={{ color: "var(--sand)" }}
               >
-                14/11/2026 · 13h às 17h (Brasília) · Online via Zoom
+                05/12/2026 · 13h às 17h (Brasília) · Online via Zoom · Inscrições até 04/12
               </p>
             </div>
           </div>
@@ -536,10 +536,11 @@ function Landing() {
               <Eyebrow>como funciona</Eyebrow>
               <SectionTitle>Três etapas. Um próximo passo concreto.</SectionTitle>
               <p className="mt-6 text-lg leading-relaxed" style={{ color: "var(--sand)" }}>
-                Você começa com uma entrevista individual. Depois, participa do Jogo do Herói
-                online, com um a quatro participantes, e constrói um plano de ação. Com duas ou mais
-                pessoas, o jogo e o plano são coletivos e mistos; com uma pessoa, a experiência é
-                individual. São seis horas de encontros por participante e apoio de IA por 30 dias.
+                Você começa com uma conversa individual de 60 minutos. Depois, participa de um
+                encontro guiado de quatro horas, com até quatro pessoas, e escreve seu plano de
+                ação. Com duas ou mais pessoas, o encontro e o plano são coletivos; com uma pessoa,
+                são individuais. São seis horas de encontros por participante e 30 dias de apoio de
+                IA.
               </p>
             </div>
             <div className="mt-8 flex flex-wrap gap-3 text-base reveal">
@@ -567,14 +568,14 @@ function Landing() {
                 },
                 {
                   title: "Romper",
-                  time: "240 min · Jogo do Herói online",
-                  body: "Dia 14/11/2026, das 13h às 17h (horário de Brasília), via Zoom. Uma experiência guiada para homens e mulheres, com um a quatro participantes. Acontece mesmo com apenas uma pessoa.",
+                  time: "240 min · encontro guiado",
+                  body: "Dia 05/12/2026, das 13h às 17h (horário de Brasília), via Zoom. Uma dinâmica de reflexão conduzida para homens e mulheres, com até quatro participantes. Acontece mesmo com apenas uma pessoa.",
                   focus: "Foco: reconhecer padrões e considerar outras escolhas.",
                 },
                 {
                   title: "Reescrever",
                   time: "60 min · plano de ação",
-                  body: "O plano de ação será agendado no dia do Jogo do Herói. Será coletivo quando houver duas ou mais pessoas e individual se houver apenas uma. Cada pessoa escolhe como aplicar as reflexões à própria rotina.",
+                  body: "O plano de ação será agendado no dia do encontro. Será coletivo quando houver duas ou mais pessoas e individual se houver apenas uma. Cada pessoa escolhe como aplicar as reflexões à própria rotina.",
                   focus: "Foco: transformar reflexão em ações na sua rotina.",
                 },
               ].map(({ title, time, body, focus }, i) => (
@@ -604,9 +605,9 @@ function Landing() {
             </ol>
             <div className="mt-10 flex flex-col items-start gap-5 reveal">
               <p className="max-w-2xl text-base leading-relaxed" style={{ color: "var(--sand)" }}>
-                A entrevista é individual. Com duas ou mais pessoas, o jogo e o plano são coletivos;
-                com uma pessoa, são individuais. O apoio de IA por 30 dias complementa a
-                experiência; não representa 30 dias de atendimento humano.
+                A conversa é individual. Com duas ou mais pessoas, o encontro e o plano são
+                coletivos; com uma pessoa, são individuais. O apoio de IA por 30 dias complementa a
+                experiência; não é atendimento humano.
               </p>
               <a
                 href={CTA_URL}
@@ -614,7 +615,7 @@ function Landing() {
                 rel="noopener noreferrer"
                 className="ds-btn ds-btn-primary"
               >
-                Solicitar entrevista
+                Quero uma das 4 vagas
               </a>
             </div>
           </div>
@@ -634,9 +635,9 @@ function Landing() {
                 Novas perspectivas.
               </SectionTitle>
               <p className="mt-6 text-lg leading-relaxed" style={{ color: "var(--sand)" }}>
-                Uma entrevista individual para compreender seu momento. Depois, o Jogo do Herói
-                online para ampliar perspectivas e construir um plano de ação. De uma a quatro
-                pessoas, com realização confirmada mesmo com apenas um participante.
+                Uma conversa individual para compreender seu momento. Depois, um encontro guiado
+                online para ampliar perspectivas e escrever um plano de ação. Até quatro pessoas,
+                com realização confirmada mesmo com apenas uma.
               </p>
               <p className="mt-6 text-base leading-relaxed" style={{ color: "var(--sand)" }}>
                 Depois dos encontros, são 30 dias de apoio de IA para continuar refletindo e
@@ -652,17 +653,17 @@ function Landing() {
                 momento e avaliar se Os Ressurgentes faz sentido para você.
               </p>
               <ul className="space-y-3 text-base leading-relaxed" style={{ color: "var(--sand)" }}>
-                <li>60 min de etapa individual</li>
-                <li>14/11/2026 · Jogo do Herói das 13h às 17h (Brasília), via Zoom</li>
-                <li>60 min de plano de ação · agendamento no dia do jogo</li>
+                <li>60 min de conversa individual</li>
+                <li>05/12/2026 · encontro guiado das 13h às 17h (Brasília), via Zoom</li>
+                <li>60 min de plano de ação · agendado no dia do encontro</li>
                 <li>30 dias de apoio de IA</li>
               </ul>
               <p
                 className="border-t pt-5 text-base leading-relaxed"
                 style={{ color: "var(--sand)" }}
               >
-                Solicite a entrevista e conheça a agenda, o investimento e as condições da Travessia
-                antes de decidir participar.
+                R$ 330 para membros fundadores. São quatro vagas, com inscrições até 04/12. Converse
+                com a gente para conhecer a agenda e as condições antes de decidir.
               </p>
               <a
                 href={CONTACT_URL}
@@ -673,8 +674,8 @@ function Landing() {
                 Quero conversar sobre meu próximo passo
               </a>
               <p className="text-xs leading-relaxed" style={{ color: "var(--sand)" }}>
-                O botão abre o WhatsApp para solicitar informações e combinar a entrevista. Esse
-                contato não confirma agendamento, reserva ou contratação.
+                O botão abre o WhatsApp para combinar a conversa. A vaga só é confirmada depois da
+                conversa e do pagamento.
               </p>
             </div>
           </div>
@@ -691,7 +692,7 @@ function Landing() {
               Se você não descobrir seu ponto cego, devolvemos seu investimento.
             </SectionTitle>
             <p className="mt-6 text-lg leading-relaxed" style={{ color: "var(--sand)" }}>
-              Se, ao final do Jogo do Herói, você considerar que não descobriu seu ponto cego,
+              Se, ao final do encontro, você considerar que não descobriu seu ponto cego,
               devolveremos integralmente o valor pago pelo programa. Basta enviar um e-mail
               informando que deseja o reembolso. Sem precisar explicar o motivo.
             </p>
@@ -793,23 +794,23 @@ function Landing() {
                 ],
                 [
                   "O que é individual e o que é coletivo?",
-                  "A etapa individual tem 60 minutos. O Jogo do Herói tem quatro horas e o plano de ação tem uma hora. Com duas ou mais pessoas, jogo e plano são coletivos; com apenas uma, são individuais.",
+                  "A conversa individual tem 60 minutos. O encontro guiado tem quatro horas e o plano de ação tem uma hora. Com duas ou mais pessoas, encontro e plano são coletivos; com apenas uma, são individuais.",
                 ],
                 [
-                  "Preciso conhecer o Jogo do Herói?",
-                  "Não é necessário conhecer o jogo. A experiência é guiada, com perguntas e reflexões a partir dos desafios trazidos pelos participantes.",
+                  "Preciso conhecer algum método antes?",
+                  "Não. O encontro é guiado, com perguntas e reflexões a partir dos desafios trazidos pelos participantes.",
                 ],
                 [
                   "Como funciona o apoio de IA?",
                   "A oferta inclui 30 dias de apoio de IA para reflexão e organização dos próximos passos. O canal, o início do período e as condições de acesso serão informados antes da compra. A IA pode errar e não substitui orientação profissional ou atendimento humano.",
                 ],
                 [
-                  "Como conhecer o investimento e as condições?",
-                  "Solicite informações pelo WhatsApp. Você receberá os detalhes da agenda, do investimento e das condições de participação antes de decidir contratar. O pedido de entrevista não constitui compra.",
+                  "Quanto custa?",
+                  "R$ 330 para membros fundadores, primeira turma. Entra a conversa individual, o encontro de quatro horas, a hora de plano e os 30 dias de apoio de IA. São quatro vagas. As condições completas são apresentadas antes de qualquer pagamento.",
                 ],
                 [
                   "Quando e onde acontecem os encontros?",
-                  "O Jogo do Herói acontece em 14/11/2026, das 13h às 17h, no horário de Brasília, online via Zoom. A entrevista é agendada individualmente. A data do plano de ação será combinada no dia do jogo. O acesso ao Zoom será enviado aos participantes confirmados.",
+                  "O encontro acontece em 05/12/2026, das 13h às 17h, no horário de Brasília, online via Zoom. A conversa individual é agendada antes. A data do plano de ação será combinada no dia do encontro. O acesso ao Zoom será enviado aos participantes confirmados.",
                 ],
                 [
                   "Preciso compartilhar informações pessoais com o grupo?",
@@ -881,8 +882,8 @@ function Landing() {
               className="mx-auto mt-6 max-w-xl text-lg leading-relaxed reveal"
               style={{ color: "var(--sand)" }}
             >
-              Conheça a proposta, esclareça suas dúvidas e avalie se esta Travessia faz sentido para
-              sua próxima fase.
+              Quatro vagas de membro fundador, R$ 330, encontro em 05/12. Conheça a proposta e
+              esclareça suas dúvidas antes de decidir.
             </p>
             <a
               href={CTA_URL}
@@ -890,7 +891,7 @@ function Landing() {
               rel="noopener noreferrer"
               className="ds-btn ds-btn-primary mt-8 reveal"
             >
-              Solicitar entrevista
+              Quero uma das 4 vagas
             </a>
           </div>
         </section>
@@ -925,10 +926,10 @@ function Landing() {
             <div id="condicoes" className="scroll-mt-28">
               <h2 className="serif text-2xl text-ivory">Antes de participar</h2>
               <p className="mt-4">
-                A entrevista é individual. O Jogo do Herói acontece online via Zoom em 14/11/2026,
-                das 13h às 17h (Brasília), com um a quatro participantes. Jogo e plano são coletivos
-                com duas ou mais pessoas e individuais com uma pessoa. O investimento e as condições
-                serão apresentados antes da contratação.
+                A conversa é individual. O encontro guiado acontece online via Zoom em 05/12/2026,
+                das 13h às 17h (Brasília), com até quatro participantes. Encontro e plano são
+                coletivos com duas ou mais pessoas e individuais com uma pessoa. O investimento e as
+                condições são apresentados antes de qualquer pagamento.
               </p>
               <p className="mt-4">
                 Antes da compra, você terá acesso às datas, ao formato, às regras de cancelamento e
@@ -1008,7 +1009,7 @@ function Landing() {
                 <ul className="space-y-2 text-sm" style={{ color: "var(--muted-foreground)" }}>
                   <li>
                     <a href={CONTACT_URL} className="hover:text-[color:var(--gold)]">
-                      Solicitar entrevista
+                      Quero uma das 4 vagas
                     </a>
                   </li>
                   {launchConfig.instagram.map((account) => (
