@@ -81,13 +81,13 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       {
         name: "description",
         content:
-          "Experiência de reconstrução para homens e mulheres: conversa individual, encontro guiado em grupo pequeno, plano de ação e 30 dias de apoio de IA. R$ 330 para membros fundadores. Inscrições até 04/12.",
+          "Experiência de reconstrução para homens e mulheres: conversa individual, encontro guiado em grupo pequeno, plano de ação e 30 dias de apoio de IA. R$ 360 para membros fundadores. Inscrições até 04/12.",
       },
       { name: "author", content: "o.gentólogo" },
       { property: "og:title", content: "OS RESSURGENTES" },
       {
         property: "og:description",
-        content: "Uma nova fase começa em você. Membros fundadores: R$ 330. Encontro em 05/12.",
+        content: "Uma nova fase começa em você. Membros fundadores: R$ 360. Encontro em 05/12.",
       },
       { property: "og:type", content: "website" },
       { property: "og:site_name", content: "OS RESSURGENTES" },
@@ -101,7 +101,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         content: "https://osressurgentes.com.br/media/os-ressurgentes-misto-poster.jpg",
       },
       { name: "twitter:title", content: "OS RESSURGENTES" },
-      { name: "twitter:description", content: "Membros fundadores: R$ 330. Encontro em 05/12." },
+      { name: "twitter:description", content: "Membros fundadores: R$ 360. Encontro em 05/12." },
       { name: "theme-color", content: "#0D0F0E" },
     ],
     links: [
