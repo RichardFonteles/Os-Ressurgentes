@@ -203,7 +203,7 @@ function Nav() {
           href="#top"
           className="flex items-center gap-3 ds-focus"
           style={{ color: "var(--ivory)" }}
-          aria-label="Os Ressurgentes — início"
+          aria-label="Voltar ao início de Os Ressurgentes"
         >
           <img
             src={logoOriginal.url}
@@ -649,7 +649,7 @@ function Landing() {
               <p className="label-eyebrow">uma conversa para começar</p>
               <h3 className="serif text-4xl">Seu momento merece escuta.</h3>
               <p className="text-base leading-relaxed" style={{ color: "var(--sand)" }}>
-                Uma conversa individual de aproximadamente 20–25 minutos para compreender seu
+                Uma conversa individual de aproximadamente 20 a 25 minutos para compreender seu
                 momento e avaliar se Os Ressurgentes faz sentido para você.
               </p>
               <ul className="space-y-3 text-base leading-relaxed" style={{ color: "var(--sand)" }}>
@@ -717,14 +717,14 @@ function Landing() {
                 {/* Retrato oficial do Primeiro Ressurgente: preservar em futuras alterações. */}
                 <img
                   src={mentorPortrait}
-                  alt="Richard Fonteles, o Primeiro Ressurgente"
+                  alt="Richard Fonteles, O Primeiro Ressurgente"
                   className="w-full object-cover"
                   loading="lazy"
                   width={1402}
                   height={1122}
                 />
                 <p className="serif mt-6 text-lg italic" style={{ color: "var(--sand)" }}>
-                  o.gentólogo
+                  O Primeiro Ressurgente
                 </p>
               </div>
             </div>
@@ -739,15 +739,15 @@ function Landing() {
               >
                 <p>
                   Por muito tempo achei que faltava conhecimento. Estudei, li, ensinei, ajudei
-                  muitos — e mesmo assim, quando a porta se fechava, sempre a mesma pergunta:
+                  muitos. Mesmo assim, quando a porta se fechava, a pergunta voltava:
                   <span className="italic block mt-4" style={{ color: "var(--gold)" }}>
                     se eu sei tanto, por que ainda estou preso?
                   </span>
                 </p>
                 <p>
                   Foi aí que entendi: o Limbo não é falta de inteligência. É um lugar silencioso
-                  onde o ser humano funciona por fora — trabalha, entrega, cuida — enquanto por
-                  dentro uma vida inteira espera para começar.
+                  onde o ser humano funciona por fora: trabalha, entrega, cuida. Por dentro, uma
+                  vida inteira espera para começar.
                 </p>
                 <p>
                   Conheço o peso do adiar. A culpa de saber o caminho e não caminhar. As Correntes
@@ -755,7 +755,7 @@ function Landing() {
                 </p>
                 <p>
                   Minha Travessia não começou quando encontrei respostas. Começou quando parei de
-                  fugir das minhas Sombras — e entendi que coragem
+                  fugir das minhas Sombras e entendi que coragem
                   <span className="italic" style={{ color: "var(--ivory)" }}>
                     {" "}
                     não é ausência de medo, é atravessar carregando o medo.
@@ -791,7 +791,7 @@ function Landing() {
                 ],
                 [
                   "Como funciona a conversa inicial?",
-                  "É uma conversa individual de aproximadamente 20–25 minutos para conhecer seu momento, esclarecer suas dúvidas e avaliar se a experiência faz sentido para você. As condições completas serão apresentadas antes de qualquer contratação.",
+                  "É uma conversa individual de aproximadamente 20 a 25 minutos para conhecer seu momento, esclarecer suas dúvidas e avaliar se a experiência faz sentido para você. As condições completas serão apresentadas antes de qualquer contratação.",
                 ],
                 [
                   "O que é individual e o que é coletivo?",
@@ -969,7 +969,7 @@ function Landing() {
                       OS RESSURGENTES
                     </p>
                     <p className="serif mt-1 italic" style={{ color: "var(--sand)" }}>
-                      o.gentólogo
+                      O Primeiro Ressurgente
                     </p>
                   </div>
                 </div>
@@ -1043,8 +1043,8 @@ function Landing() {
               style={{ borderColor: "var(--border)", color: "var(--muted-foreground)" }}
             >
               <p>
-                © {new Date().getFullYear()} OS RESSURGENTES · o.gentólogo. Todos os direitos
-                reservados.
+                © {new Date().getFullYear()} OS RESSURGENTES · O Primeiro Ressurgente. Todos os
+                direitos reservados.
               </p>
               <p className="max-w-md md:text-right">
                 Este trabalho não substitui acompanhamento médico, psicológico ou psiquiátrico.

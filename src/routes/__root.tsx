@@ -83,7 +83,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         content:
           "Experiência de reconstrução para homens e mulheres: conversa individual, encontro guiado em grupo pequeno, plano de ação e 30 dias de apoio de IA. R$ 360 para membros fundadores. Inscrições até 04/12.",
       },
-      { name: "author", content: "o.gentólogo" },
+      { name: "author", content: "O Primeiro Ressurgente" },
       { property: "og:title", content: "OS RESSURGENTES" },
       {
         property: "og:description",

@@ -16,3 +16,9 @@
 - Não substituir, regenerar, editar, recortar, retocar, aplicar logotipo ao fundo ou alterar rosto, roupa, expressão, enquadramento ou iluminação sem **pedido explícito** do proprietário.
 - Não voltar a utilizar `mentor-portrait-original.jpg.asset.json` nessa seção: essa referência contém a versão antiga com o logotipo dourado ao fundo.
 - Em toda atualização do site, verificar se a fotografia oficial continua carregando corretamente e permanece inalterada.
+
+## Regra permanente — voz e assinatura dos textos públicos
+
+- Usar **O Primeiro Ressurgente** como assinatura e identificação pública no site. Não voltar a usar `o.gentólogo` sem solicitação explícita de Richard Fonteles.
+- Evitar travessões e meia-riscas nos textos visíveis da landing page. Preferir ponto, vírgula ou dois-pontos, de acordo com o sentido da frase, para manter uma voz direta e natural.
+- Preservar o significado de SONHO GRANDE, LIMBO, PONTO CEGO, Travessia e Sombras. Não alterar preços, datas, garantias ou condições comerciais em revisões apenas de estilo.
