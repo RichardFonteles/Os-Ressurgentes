@@ -1,7 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import heroForest from "@/assets/hero-forest.jpg";
-import mentorPortrait from "@/assets/mentor-portrait-original.jpg.asset.json";
+import mentorPortrait from "@/assets/primeiro-ressurgente-oficial.webp";
 import horizon from "@/assets/horizon.jpg";
 import logoOriginal from "@/assets/logo-transparent.png.asset.json";
 import { launchConfig } from "@/lib/launch-config";
@@ -714,13 +714,14 @@ function Landing() {
           <div className="container-editorial grid gap-16 lg:grid-cols-[minmax(0,2fr)_minmax(0,3fr)] lg:gap-24">
             <div className="reveal">
               <div className="sticky top-32">
+                {/* Retrato oficial do Primeiro Ressurgente: preservar em futuras alterações. */}
                 <img
-                  src={mentorPortrait.url}
-                  alt="Fotografia de o.gentólogo"
+                  src={mentorPortrait}
+                  alt="Richard Fonteles, o Primeiro Ressurgente"
                   className="w-full object-cover"
                   loading="lazy"
-                  width={1024}
-                  height={1024}
+                  width={1402}
+                  height={1122}
                 />
                 <p className="serif mt-6 text-lg italic" style={{ color: "var(--sand)" }}>
                   o.gentólogo
