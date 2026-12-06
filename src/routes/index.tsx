@@ -393,7 +393,7 @@ function Landing() {
               >
                 Para quem já sabe o que precisa mudar e ainda não deu o passo. Uma conversa só sua,
                 um encontro guiado com até quatro pessoas e um plano de ação escrito por você.
-                Membros fundadores: R$ 360.
+                Membros fundadores: R$ 1.557,00.
               </p>
               <p className="serif mt-10 text-xl italic reveal" style={{ color: "var(--gold)" }}>
                 Descer ao fundo. Ressurgir transformado.
@@ -662,7 +662,7 @@ function Landing() {
                 className="border-t pt-5 text-base leading-relaxed"
                 style={{ color: "var(--sand)" }}
               >
-                R$ 360 para membros fundadores. São quatro vagas, com inscrições até 11/12. Converse
+                R$ 1.557,00 para membros fundadores. São quatro vagas, com inscrições até 11/12. Converse
                 com a gente para conhecer a agenda e as condições antes de decidir.
               </p>
               <a
@@ -807,7 +807,7 @@ function Landing() {
                 ],
                 [
                   "Quanto custa?",
-                  "R$ 360 para membros fundadores, primeira turma. À vista, R$ 360. No cartão, em até 10x, conforme condições e acréscimos da operadora. Entra a conversa individual, o encontro de quatro horas, a hora de plano e os 30 dias de apoio de IA. São quatro vagas. As condições completas são apresentadas antes de qualquer pagamento.",
+                  "R$ 1.557,00 para membros fundadores, primeira turma. À vista, R$ 1.557,00. No cartão, em até 10x, conforme condições e acréscimos da operadora. Entra a conversa individual, o encontro de quatro horas, a hora de plano e os 30 dias de apoio de IA. São quatro vagas. As condições completas são apresentadas antes de qualquer pagamento.",
                 ],
                 [
                   "Quando e onde acontecem os encontros?",
@@ -883,7 +883,7 @@ function Landing() {
               className="mx-auto mt-6 max-w-xl text-lg leading-relaxed reveal"
               style={{ color: "var(--sand)" }}
             >
-              Quatro vagas de membro fundador, R$ 360, encontro em 12/12. Conheça a proposta e
+              Quatro vagas de membro fundador, R$ 1.557,00, encontro em 12/12. Conheça a proposta e
               esclareça suas dúvidas antes de decidir.
             </p>
             <a
