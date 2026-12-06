@@ -415,7 +415,7 @@ function Landing() {
                 className="mt-6 text-xs uppercase tracking-[0.32em] reveal"
                 style={{ color: "var(--sand)" }}
               >
-                05/12/2026 · 13h às 17h (Brasília) · Online via Zoom · Inscrições até 04/12
+                12/12/2026 · 13h às 17h (Brasília) · Online via Zoom · Inscrições até 11/12
               </p>
             </div>
           </div>
@@ -569,7 +569,7 @@ function Landing() {
                 {
                   title: "Romper",
                   time: "240 min · encontro guiado",
-                  body: "Dia 05/12/2026, das 13h às 17h (horário de Brasília), via Zoom. Uma dinâmica de reflexão conduzida para homens e mulheres, com até quatro participantes. Acontece mesmo com apenas uma pessoa.",
+                  body: "Dia 12/12/2026, das 13h às 17h (horário de Brasília), via Zoom. Uma dinâmica de reflexão conduzida para homens e mulheres, com até quatro participantes. Acontece mesmo com apenas uma pessoa.",
                   focus: "Foco: reconhecer padrões e considerar outras escolhas.",
                 },
                 {
@@ -654,7 +654,7 @@ function Landing() {
               </p>
               <ul className="space-y-3 text-base leading-relaxed" style={{ color: "var(--sand)" }}>
                 <li>60 min de conversa individual</li>
-                <li>05/12/2026 · encontro guiado das 13h às 17h (Brasília), via Zoom</li>
+                <li>12/12/2026 · encontro guiado das 13h às 17h (Brasília), via Zoom</li>
                 <li>60 min de plano de ação · agendado no dia do encontro</li>
                 <li>30 dias de apoio de IA</li>
               </ul>
@@ -662,7 +662,7 @@ function Landing() {
                 className="border-t pt-5 text-base leading-relaxed"
                 style={{ color: "var(--sand)" }}
               >
-                R$ 360 para membros fundadores. São quatro vagas, com inscrições até 04/12. Converse
+                R$ 360 para membros fundadores. São quatro vagas, com inscrições até 11/12. Converse
                 com a gente para conhecer a agenda e as condições antes de decidir.
               </p>
               <a
@@ -811,7 +811,7 @@ function Landing() {
                 ],
                 [
                   "Quando e onde acontecem os encontros?",
-                  "O encontro acontece em 05/12/2026, das 13h às 17h, no horário de Brasília, online via Zoom. A conversa individual é agendada antes. A data do plano de ação será combinada no dia do encontro. O acesso ao Zoom será enviado aos participantes confirmados.",
+                  "O encontro acontece em 12/12/2026, das 13h às 17h, no horário de Brasília, online via Zoom. A conversa individual é agendada antes. A data do plano de ação será combinada no dia do encontro. O acesso ao Zoom será enviado aos participantes confirmados.",
                 ],
                 [
                   "Preciso compartilhar informações pessoais com o grupo?",
@@ -883,7 +883,7 @@ function Landing() {
               className="mx-auto mt-6 max-w-xl text-lg leading-relaxed reveal"
               style={{ color: "var(--sand)" }}
             >
-              Quatro vagas de membro fundador, R$ 360, encontro em 05/12. Conheça a proposta e
+              Quatro vagas de membro fundador, R$ 360, encontro em 12/12. Conheça a proposta e
               esclareça suas dúvidas antes de decidir.
             </p>
             <a
@@ -927,7 +927,7 @@ function Landing() {
             <div id="condicoes" className="scroll-mt-28">
               <h2 className="serif text-2xl text-ivory">Antes de participar</h2>
               <p className="mt-4">
-                A conversa é individual. O encontro guiado acontece online via Zoom em 05/12/2026,
+                A conversa é individual. O encontro guiado acontece online via Zoom em 12/12/2026,
                 das 13h às 17h (Brasília), com até quatro participantes. Encontro e plano são
                 coletivos com duas ou mais pessoas e individuais com uma pessoa. O investimento e as
                 condições são apresentados antes de qualquer pagamento.
