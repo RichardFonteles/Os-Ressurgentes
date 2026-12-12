@@ -1,17 +1,15 @@
+// Agenda aberta: conversa individual primeiro, datas combinadas a partir dela.
 // Só habilite vendas depois de validar checkout, agenda e condições de participação.
 export const launchConfig = {
   participantsPerRound: 4,
   minimumParticipants: 1,
-  eventDate: "2026-12-12",
-  eventStart: "13:00",
-  eventEnd: "17:00",
-  eventTimeZone: "America/Sao_Paulo",
+  agendaAberta: true,
   eventPlatform: "Zoom",
   refundEmail: "rafonteles@gmail.com",
   checkoutUrl: "",
   salesApproved: false,
   contactUrl:
-    "https://wa.me/5585996983300?text=Quero%20uma%20das%204%20vagas%20de%20membro%20fundador%20dos%20Ressurgentes",
+    "https://wa.me/5585989509493?text=EU%20DECIDO.%20Quero%20conversar%20sobre%20meu%20pr%C3%B3ximo%20passo%20nos%20Ressurgentes",
   instagram: [
     { label: "@heroi.me", url: "https://www.instagram.com/heroi.me/" },
     { label: "@richardfonteles1", url: "https://www.instagram.com/richardfonteles1/" },

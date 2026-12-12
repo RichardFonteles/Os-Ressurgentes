@@ -233,7 +233,7 @@ function Nav() {
             className="ds-btn ds-btn-primary hidden md:inline-flex"
             style={{ padding: "0.65rem 1.15rem", fontSize: "0.7rem" }}
           >
-            Quero uma das 4 vagas
+            Quero conversar sobre meu próximo passo
           </a>
           <button
             type="button"
@@ -294,7 +294,7 @@ function Nav() {
             onClick={() => setOpen(false)}
             className="ds-btn ds-btn-primary mt-6"
           >
-            Quero uma das 4 vagas
+            Quero conversar sobre meu próximo passo
           </a>
         </nav>
       </div>
@@ -391,9 +391,9 @@ function Landing() {
                 className="mt-8 max-w-xl text-lg md:text-xl font-light leading-relaxed reveal"
                 style={{ color: "rgba(240,234,223,0.78)" }}
               >
-                Para quem já sabe o que precisa mudar e ainda não deu o passo. Uma conversa só sua,
-                um encontro guiado com até quatro pessoas e um plano de ação escrito por você.
-                Membros fundadores: R$ 1.557,00.
+                Os Ressurgentes é para quem sabe o que precisa mudar e ainda não deu o passo. Uma
+                conversa individual, um encontro guiado com até quatro pessoas, um plano de ação e
+                30 dias de apoio.
               </p>
               <p className="serif mt-10 text-xl italic reveal" style={{ color: "var(--gold)" }}>
                 Descer ao fundo. Ressurgir transformado.
@@ -405,7 +405,7 @@ function Landing() {
                   rel="noopener noreferrer"
                   className="ds-btn ds-btn-primary"
                 >
-                  Quero uma das 4 vagas
+                  Quero conversar sobre meu próximo passo
                 </a>
                 <a href="#video-travessia" className="ds-btn ds-btn-ghost">
                   Assistir à Travessia
@@ -415,7 +415,7 @@ function Landing() {
                 className="mt-6 text-xs uppercase tracking-[0.32em] reveal"
                 style={{ color: "var(--sand)" }}
               >
-                12/12/2026 · 13h às 17h (Brasília) · Online via Zoom · Inscrições até 11/12
+                Agenda aberta · Online · O primeiro passo é uma conversa individual de 20 a 25 minutos
               </p>
             </div>
           </div>
@@ -476,7 +476,7 @@ function Landing() {
                   style={{ color: "var(--sand)" }}
                 >
                   Filme ilustrativo com imagens geradas por IA, animação e locução sintética em
-                  português. O vídeo apresenta o formato com quatro pessoas; neste encontro, a
+                  português. O vídeo apresenta o formato com quatro pessoas; nos encontros, a
                   experiência acontece com um a quatro participantes.
                 </figcaption>
               </figure>
@@ -536,27 +536,9 @@ function Landing() {
               <Eyebrow>como funciona</Eyebrow>
               <SectionTitle>Três etapas. Um próximo passo concreto.</SectionTitle>
               <p className="mt-6 text-lg leading-relaxed" style={{ color: "var(--sand)" }}>
-                Você começa com uma conversa individual de 60 minutos. Depois, participa de um
-                encontro guiado de quatro horas, com até quatro pessoas, e escreve seu plano de
-                ação. Com duas ou mais pessoas, o encontro e o plano são coletivos; com uma pessoa,
-                são individuais. São seis horas de encontros por participante e 30 dias de apoio de
-                IA.
+                Três etapas, em agenda aberta. As datas são combinadas com você, a partir da
+                conversa individual.
               </p>
-            </div>
-            <div className="mt-8 flex flex-wrap gap-3 text-base reveal">
-              {[
-                "Entrevista individual",
-                "De 1 a 4 participantes",
-                "6 horas de encontros + 30 dias de IA",
-              ].map((label) => (
-                <span
-                  key={label}
-                  className="border px-4 py-2"
-                  style={{ borderColor: "var(--border)", color: "var(--sand)" }}
-                >
-                  {label}
-                </span>
-              ))}
             </div>
             <ol className="mt-12 grid gap-8 md:grid-cols-3">
               {[
@@ -569,13 +551,13 @@ function Landing() {
                 {
                   title: "Romper",
                   time: "240 min · encontro guiado",
-                  body: "Dia 12/12/2026, das 13h às 17h (horário de Brasília), via Zoom. Uma dinâmica de reflexão conduzida para homens e mulheres, com até quatro participantes. Acontece mesmo com apenas uma pessoa.",
+                  body: "Encontro guiado online, em data combinada com você. Uma dinâmica de reflexão conduzida para homens e mulheres, com até quatro participantes. Acontece mesmo com apenas uma pessoa.",
                   focus: "Foco: reconhecer padrões e considerar outras escolhas.",
                 },
                 {
                   title: "Reescrever",
                   time: "60 min · plano de ação",
-                  body: "O plano de ação será agendado no dia do encontro. Será coletivo quando houver duas ou mais pessoas e individual se houver apenas uma. Cada pessoa escolhe como aplicar as reflexões à própria rotina.",
+                  body: "Plano de ação escrito por você, em data combinada a partir da conversa individual. Será coletivo quando houver duas ou mais pessoas e individual se houver apenas uma.",
                   focus: "Foco: transformar reflexão em ações na sua rotina.",
                 },
               ].map(({ title, time, body, focus }, i) => (
@@ -604,18 +586,13 @@ function Landing() {
               ))}
             </ol>
             <div className="mt-10 flex flex-col items-start gap-5 reveal">
-              <p className="max-w-2xl text-base leading-relaxed" style={{ color: "var(--sand)" }}>
-                A conversa é individual. Com duas ou mais pessoas, o encontro e o plano são
-                coletivos; com uma pessoa, são individuais. O apoio de IA por 30 dias complementa a
-                experiência; não é atendimento humano.
-              </p>
               <a
                 href={CTA_URL}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="ds-btn ds-btn-primary"
               >
-                Quero uma das 4 vagas
+                Quero conversar sobre meu próximo passo
               </a>
             </div>
           </div>
@@ -628,43 +605,37 @@ function Landing() {
         >
           <div className="container-editorial grid gap-12 lg:grid-cols-2">
             <div>
-              <Eyebrow>o próximo passo</Eyebrow>
+              <Eyebrow>o que está incluído</Eyebrow>
               <SectionTitle>
-                Seu próximo passo.
+                Agenda aberta.
                 <br />
-                Novas perspectivas.
+                Comece por uma conversa.
               </SectionTitle>
               <p className="mt-6 text-lg leading-relaxed" style={{ color: "var(--sand)" }}>
-                Uma conversa individual para compreender seu momento. Depois, um encontro guiado
-                online para ampliar perspectivas e escrever um plano de ação. Até quatro pessoas,
-                com realização confirmada mesmo com apenas uma.
+                O primeiro passo é uma conversa individual de 20 a 25 minutos, sem compromisso,
+                para conhecer a proposta e esclarecer suas dúvidas antes de decidir. As datas dos
+                próximos encontros são combinadas a partir dessa conversa.
               </p>
               <p className="mt-6 text-base leading-relaxed" style={{ color: "var(--sand)" }}>
-                Depois dos encontros, são 30 dias de apoio de IA para continuar refletindo e
-                organizar seus próximos passos. Você escolhe o que compartilhar e mantém a
-                responsabilidade pelas próprias decisões.
+                Valor do programa: R$ 1.557. As condições completas são apresentadas na conversa
+                individual, antes de qualquer pagamento.
               </p>
             </div>
             <div className="ds-card p-8 md:p-10">
-              <p className="label-eyebrow">uma conversa para começar</p>
+              <p className="label-eyebrow">o programa</p>
               <h3 className="serif text-4xl">Seu momento merece escuta.</h3>
-              <p className="text-base leading-relaxed" style={{ color: "var(--sand)" }}>
-                Uma conversa individual de aproximadamente 20 a 25 minutos para compreender seu
-                momento e avaliar se Os Ressurgentes faz sentido para você.
-              </p>
               <ul className="space-y-3 text-base leading-relaxed" style={{ color: "var(--sand)" }}>
-                <li>60 min de conversa individual</li>
-                <li>12/12/2026 · encontro guiado das 13h às 17h (Brasília), via Zoom</li>
-                <li>60 min de plano de ação · agendado no dia do encontro</li>
-                <li>30 dias de apoio de IA</li>
+                <li>
+                  Conversa individual de 60 minutos, para identificar o ponto cego que mantém o
+                  padrão se repetindo.
+                </li>
+                <li>
+                  Encontro guiado online de quatro horas, com até quatro pessoas, em data combinada
+                  com você.
+                </li>
+                <li>Plano de ação de 60 minutos, escrito por você, com acompanhamento.</li>
+                <li>30 dias de apoio para organizar os próximos passos.</li>
               </ul>
-              <p
-                className="border-t pt-5 text-base leading-relaxed"
-                style={{ color: "var(--sand)" }}
-              >
-                R$ 1.557,00 para membros fundadores. São quatro vagas, com inscrições até 11/12. Converse
-                com a gente para conhecer a agenda e as condições antes de decidir.
-              </p>
               <a
                 href={CONTACT_URL}
                 target="_blank"
@@ -674,8 +645,8 @@ function Landing() {
                 Quero conversar sobre meu próximo passo
               </a>
               <p className="text-xs leading-relaxed" style={{ color: "var(--sand)" }}>
-                O botão abre o WhatsApp para combinar a conversa. A vaga só é confirmada depois da
-                conversa e do pagamento.
+                O botão abre o WhatsApp para combinar a conversa. Escreva EU DECIDO e conversamos
+                sobre os próximos encontros.
               </p>
             </div>
           </div>
@@ -692,7 +663,7 @@ function Landing() {
               Se você não descobrir seu ponto cego, devolvemos seu investimento.
             </SectionTitle>
             <p className="mt-6 text-lg leading-relaxed" style={{ color: "var(--sand)" }}>
-              Se, ao final do encontro, você considerar que não descobriu seu ponto cego,
+              Se, ao final do encontro guiado, você considerar que não descobriu seu ponto cego,
               devolveremos integralmente o valor pago pelo programa. Basta enviar um e-mail
               informando que deseja o reembolso. Sem precisar explicar o motivo.
             </p>
@@ -786,16 +757,12 @@ function Landing() {
             <div className="mt-10 reveal">
               {[
                 [
-                  "Quem pode participar?",
-                  "Homens e mulheres que buscam desenvolvimento pessoal para uma nova fase. A experiência tem de um a quatro participantes. Com duas ou mais pessoas, o grupo é misto; com uma, a experiência é individual e acontece normalmente.",
+                  "Preciso compartilhar informações pessoais com o grupo?",
+                  "Você decide o que deseja compartilhar. A entrevista é individual. A participação coletiva exige respeito aos limites e à confidencialidade das histórias de outras pessoas; não há gravação autorizada por padrão.",
                 ],
                 [
-                  "Como funciona a conversa inicial?",
-                  "É uma conversa individual de aproximadamente 20 a 25 minutos para conhecer seu momento, esclarecer suas dúvidas e avaliar se a experiência faz sentido para você. As condições completas serão apresentadas antes de qualquer contratação.",
-                ],
-                [
-                  "O que é individual e o que é coletivo?",
-                  "A conversa individual tem 60 minutos. O encontro guiado tem quatro horas e o plano de ação tem uma hora. Com duas ou mais pessoas, encontro e plano são coletivos; com apenas uma, são individuais.",
+                  "A Travessia substitui terapia?",
+                  "Não. É uma proposta de desenvolvimento pessoal e não substitui acompanhamento médico, psicológico ou psiquiátrico. Não há promessa de cura ou de resultados garantidos.",
                 ],
                 [
                   "Preciso conhecer algum método antes?",
@@ -806,20 +773,8 @@ function Landing() {
                   "A oferta inclui 30 dias de apoio de IA para reflexão e organização dos próximos passos. O canal, o início do período e as condições de acesso serão informados antes da compra. A IA pode errar e não substitui orientação profissional ou atendimento humano.",
                 ],
                 [
-                  "Quanto custa?",
-                  "R$ 1.557,00 para membros fundadores, primeira turma. À vista, R$ 1.557,00. No cartão, em até 10x, conforme condições e acréscimos da operadora. Entra a conversa individual, o encontro de quatro horas, a hora de plano e os 30 dias de apoio de IA. São quatro vagas. As condições completas são apresentadas antes de qualquer pagamento.",
-                ],
-                [
-                  "Quando e onde acontecem os encontros?",
-                  "O encontro acontece em 12/12/2026, das 13h às 17h, no horário de Brasília, online via Zoom. A conversa individual é agendada antes. A data do plano de ação será combinada no dia do encontro. O acesso ao Zoom será enviado aos participantes confirmados.",
-                ],
-                [
-                  "Preciso compartilhar informações pessoais com o grupo?",
-                  "Você decide o que deseja compartilhar. A entrevista é individual. A participação coletiva exige respeito aos limites e à confidencialidade das histórias de outras pessoas; não há gravação autorizada por padrão.",
-                ],
-                [
-                  "A Travessia substitui terapia?",
-                  "Não. É uma proposta de desenvolvimento pessoal e não substitui acompanhamento médico, psicológico ou psiquiátrico. Não há promessa de cura ou de resultados garantidos.",
+                  "Como começo?",
+                  "A agenda está aberta. Comece por uma conversa individual de 20 a 25 minutos, em horário combinado com você. A data do encontro guiado e do plano de ação é combinada a partir dessa conversa. Os encontros são online e o acesso é enviado aos participantes confirmados.",
                 ],
               ].map(([question, answer]) => (
                 <details
@@ -883,8 +838,8 @@ function Landing() {
               className="mx-auto mt-6 max-w-xl text-lg leading-relaxed reveal"
               style={{ color: "var(--sand)" }}
             >
-              Quatro vagas de membro fundador, R$ 1.557,00, encontro em 12/12. Conheça a proposta e
-              esclareça suas dúvidas antes de decidir.
+              A agenda está aberta. Comece por uma conversa individual de 20 a 25 minutos para
+              conhecer a proposta e esclarecer suas dúvidas antes de decidir.
             </p>
             <a
               href={CTA_URL}
@@ -892,7 +847,7 @@ function Landing() {
               rel="noopener noreferrer"
               className="ds-btn ds-btn-primary mt-8 reveal"
             >
-              Quero uma das 4 vagas
+              Quero conversar sobre meu próximo passo
             </a>
           </div>
         </section>
@@ -919,7 +874,7 @@ function Landing() {
                 .
               </p>
               <p className="mt-4">
-                Antes das inscrições, serão apresentadas as informações completas sobre tratamento
+                Antes da contratação, serão apresentadas as informações completas sobre tratamento
                 de dados, pagamento e apoio de IA. A entrevista individual não será enviada
                 automaticamente ao grupo ou à IA.
               </p>
@@ -927,10 +882,11 @@ function Landing() {
             <div id="condicoes" className="scroll-mt-28">
               <h2 className="serif text-2xl text-ivory">Antes de participar</h2>
               <p className="mt-4">
-                A conversa é individual. O encontro guiado acontece online via Zoom em 12/12/2026,
-                das 13h às 17h (Brasília), com até quatro participantes. Encontro e plano são
-                coletivos com duas ou mais pessoas e individuais com uma pessoa. O investimento e as
-                condições são apresentados antes de qualquer pagamento.
+                A agenda está aberta e a conversa individual vem primeiro, em horário combinado
+                com você. O encontro guiado acontece online, com até quatro participantes, em data
+                combinada a partir dessa conversa. Encontro e plano são coletivos com duas ou mais
+                pessoas e individuais com uma pessoa. O investimento e as condições são
+                apresentados antes de qualquer pagamento.
               </p>
               <p className="mt-4">
                 Antes da compra, você terá acesso às datas, ao formato, às regras de cancelamento e
@@ -1010,7 +966,7 @@ function Landing() {
                 <ul className="space-y-2 text-sm" style={{ color: "var(--muted-foreground)" }}>
                   <li>
                     <a href={CONTACT_URL} className="hover:text-[color:var(--gold)]">
-                      Quero uma das 4 vagas
+                      Quero conversar sobre meu próximo passo
                     </a>
                   </li>
                   {launchConfig.instagram.map((account) => (
